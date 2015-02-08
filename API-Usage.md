@@ -15,11 +15,11 @@ Requires
 
 Provides
 _List of available friends_
-- [first_name]
-- [last_name]
-- [start_time]
-- [end_time]
-- [blurb]
+- **first_name**
+- **last_name**
+- **start_time**
+- **end_time**
+- **blurb**
 
 ## /bye
 _Clears your database record after finding a friend or [end_time - not yet]._
